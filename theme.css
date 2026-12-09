@@ -735,3 +735,199 @@ footer {
     transition: none;
   }
 }
+
+:root[data-theme="cyberpunk"] {
+  color-scheme: dark;
+  --night: #050711;
+  --plum: #11152a;
+  --plum-light: #1d2350;
+  --wine: #4a176f;
+  --candle: #00f0ff;
+  --bone: #edfaff;
+  --muted: #9fb8c9;
+  --line: rgb(0 240 255 / 48%);
+}
+
+:root[data-theme="cyberpunk"] body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: var(--bone);
+  background-color: var(--night);
+  background-image:
+    linear-gradient(rgb(3 7 20 / 62%), rgb(3 7 20 / 78%)),
+    repeating-linear-gradient(0deg, rgb(0 240 255 / 4%) 0 1px, transparent 1px 4px),
+    url("Images/cyberpunk_background.jpg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+}
+
+:root[data-theme="cyberpunk"] h1,
+:root[data-theme="cyberpunk"] h2,
+:root[data-theme="cyberpunk"] h3,
+:root[data-theme="cyberpunk"] .focus-heading,
+:root[data-theme="cyberpunk"] .section-heading h2,
+:root[data-theme="cyberpunk"] .hero-card h3 {
+  color: var(--bone);
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  letter-spacing: 0.02em;
+  text-shadow: 0 0 18px rgb(0 240 255 / 25%);
+}
+
+:root[data-theme="cyberpunk"] header h1.text-6xl,
+:root[data-theme="cyberpunk"] .profile-card h1 {
+  color: #f4feff;
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  text-transform: uppercase;
+  text-shadow:
+    2px 2px 0 rgb(255 38 201 / 72%),
+    -2px -1px 0 rgb(0 240 255 / 48%);
+}
+
+:root[data-theme="cyberpunk"] nav[aria-label="Main navigation"] {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: rgb(5 8 24 / 88%);
+  box-shadow: 0 0 22px rgb(0 240 255 / 10%);
+  clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
+}
+
+:root[data-theme="cyberpunk"] .nav-link {
+  border: 1px solid rgb(0 240 255 / 35%) !important;
+  border-radius: 2px !important;
+  background: rgb(13 18 43 / 96%) !important;
+  color: #bdfaff !important;
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+
+:root[data-theme="cyberpunk"] .nav-link[aria-current="page"] {
+  border-color: #00f0ff !important;
+  background: linear-gradient(135deg, #4a176f, #b21583) !important;
+  color: #ffffff !important;
+  box-shadow: inset 0 0 12px rgb(0 240 255 / 18%), 0 0 12px rgb(255 38 201 / 24%);
+}
+
+:root[data-theme="cyberpunk"] .nav-link:hover,
+:root[data-theme="cyberpunk"] .nav-link:focus-visible {
+  border-color: #ff26c9 !important;
+  background: #1d2350 !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 16px rgb(255 38 201 / 28%);
+  transform: translateY(-2px);
+}
+
+:root[data-theme="cyberpunk"] .notepad,
+:root[data-theme="cyberpunk"] .notepad.progress-frame {
+  border: 1px solid var(--line);
+  border-radius: 4px !important;
+  background:
+    linear-gradient(135deg, rgb(17 21 42 / 96%), rgb(5 8 24 / 94%));
+  box-shadow:
+    0 18px 44px rgb(0 0 0 / 48%),
+    inset 0 0 24px rgb(0 240 255 / 4%),
+    0 0 14px rgb(0 240 255 / 8%);
+  clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+}
+
+:root[data-theme="cyberpunk"] .notepad::before {
+  height: 3px;
+  background: linear-gradient(90deg, #00f0ff 0 32%, #ff26c9 32% 68%, #ffb000 68%);
+  box-shadow: 0 0 10px rgb(0 240 255 / 55%);
+}
+
+:root[data-theme="cyberpunk"] .text-black,
+:root[data-theme="cyberpunk"] .text-gray-700,
+:root[data-theme="cyberpunk"] .profile-bio,
+:root[data-theme="cyberpunk"] .profile-list,
+:root[data-theme="cyberpunk"] .hobby-list,
+:root[data-theme="cyberpunk"] .focus-score,
+:root[data-theme="cyberpunk"] .meter-label {
+  color: var(--bone);
+}
+
+:root[data-theme="cyberpunk"] .text-gray-600,
+:root[data-theme="cyberpunk"] header > p,
+:root[data-theme="cyberpunk"] header .text-xl,
+:root[data-theme="cyberpunk"] .focus-game,
+:root[data-theme="cyberpunk"] .meter-caption,
+:root[data-theme="cyberpunk"] .section-heading p,
+:root[data-theme="cyberpunk"] .hero-score,
+:root[data-theme="cyberpunk"] footer,
+:root[data-theme="cyberpunk"] .profile-pronouns {
+  color: var(--muted);
+}
+
+:root[data-theme="cyberpunk"] .text-emerald-800,
+:root[data-theme="cyberpunk"] .text-emerald-700,
+:root[data-theme="cyberpunk"] .notepad h2.text-4xl,
+:root[data-theme="cyberpunk"] .notepad h2.text-3xl,
+:root[data-theme="cyberpunk"] .notepad h3,
+:root[data-theme="cyberpunk"] .panel-label,
+:root[data-theme="cyberpunk"] header .intro-copy,
+:root[data-theme="cyberpunk"] .focus-label,
+:root[data-theme="cyberpunk"] .game-status,
+:root[data-theme="cyberpunk"] .focus-score strong,
+:root[data-theme="cyberpunk"] .hero-score strong,
+:root[data-theme="cyberpunk"] .profile-list li::before {
+  color: #00f0ff;
+  text-shadow: 0 0 10px rgb(0 240 255 / 35%);
+}
+
+:root[data-theme="cyberpunk"] .notepad .grid > div,
+:root[data-theme="cyberpunk"] .profile-columns > section,
+:root[data-theme="cyberpunk"] .hero-card {
+  border-color: rgb(0 240 255 / 24%);
+  background: rgb(4 7 20 / 72%);
+}
+
+:root[data-theme="cyberpunk"] .profile-pronouns {
+  border-top-color: var(--line);
+  border-bottom-color: var(--line);
+}
+
+:root[data-theme="cyberpunk"] .profile-portrait,
+:root[data-theme="cyberpunk"] .focus-portrait,
+:root[data-theme="cyberpunk"] .hero-portrait {
+  filter: drop-shadow(0 0 10px rgb(0 240 255 / 38%)) drop-shadow(0 0 18px rgb(255 38 201 / 16%));
+}
+
+:root[data-theme="cyberpunk"] .song-portrait {
+  border-color: #00f0ff;
+  box-shadow: 0 0 10px rgb(0 240 255 / 22%);
+}
+
+:root[data-theme="cyberpunk"] .progress-meter,
+:root[data-theme="cyberpunk"] .progress-meter::-webkit-progress-bar {
+  border-radius: 0;
+  background: #171a34;
+  box-shadow: inset 0 0 8px rgb(0 0 0 / 70%);
+}
+
+:root[data-theme="cyberpunk"] .progress-meter {
+  accent-color: #00f0ff;
+}
+
+:root[data-theme="cyberpunk"] .progress-meter::-webkit-progress-value {
+  border-radius: 0;
+  background: linear-gradient(90deg, #7b20a3 0%, #ff26c9 55%, #00f0ff 100%);
+  box-shadow: 0 0 10px rgb(0 240 255 / 45%);
+}
+
+:root[data-theme="cyberpunk"] .progress-meter::-moz-progress-bar {
+  border-radius: 0;
+  background: linear-gradient(90deg, #7b20a3 0%, #ff26c9 55%, #00f0ff 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme="cyberpunk"] .nav-link,
+  :root[data-theme="cyberpunk"] .nav-link:hover,
+  :root[data-theme="cyberpunk"] .nav-link:focus-visible {
+    transform: none;
+    transition: none;
+  }
+}

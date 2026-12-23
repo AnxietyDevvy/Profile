@@ -931,3 +931,207 @@ footer {
     transition: none;
   }
 }
+
+:root[data-theme="christmas"] {
+  color-scheme: light;
+  --night: #eaf6fb;
+  --plum: #fffdf7;
+  --plum-light: #edf5ea;
+  --wine: #9e1f26;
+  --candle: #b51624;
+  --bone: #18372f;
+  --muted: #587268;
+  --line: rgb(43 116 83 / 38%);
+}
+
+:root[data-theme="christmas"] body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: var(--bone);
+  background-color: var(--night);
+  background-image:
+    linear-gradient(rgb(224 241 247 / 48%), rgb(244 250 250 / 62%)),
+    radial-gradient(circle at 12% 18%, rgb(255 255 255 / 82%) 0 2px, transparent 3px),
+    radial-gradient(circle at 82% 32%, rgb(255 255 255 / 68%) 0 1.5px, transparent 3px),
+    url("Images/christmas_background.gif");
+  background-position: center;
+  background-size: cover, 34px 34px, 27px 27px, cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat, repeat, repeat, no-repeat;
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+}
+
+:root[data-theme="christmas"] h1,
+:root[data-theme="christmas"] h2,
+:root[data-theme="christmas"] h3,
+:root[data-theme="christmas"] .focus-heading,
+:root[data-theme="christmas"] .section-heading h2,
+:root[data-theme="christmas"] .hero-card h3 {
+  color: #18372f;
+  font-family: Georgia, 'Times New Roman', serif;
+  letter-spacing: 0;
+  text-shadow: 0 2px 10px rgb(255 255 255 / 70%);
+}
+
+:root[data-theme="christmas"] header h1.text-6xl,
+:root[data-theme="christmas"] .profile-card h1 {
+  color: #9e1f26;
+  font-family: Georgia, 'Times New Roman', serif;
+  text-shadow:
+    0 2px 0 #fff,
+    0 4px 14px rgb(74 119 100 / 24%);
+}
+
+:root[data-theme="christmas"] nav[aria-label="Main navigation"] {
+  border: 1px solid rgb(62 125 93 / 36%);
+  border-radius: 999px;
+  background: rgb(255 253 247 / 92%);
+  box-shadow: 0 8px 24px rgb(47 91 74 / 16%), inset 0 0 0 3px rgb(180 35 42 / 4%);
+  backdrop-filter: blur(7px);
+}
+
+:root[data-theme="christmas"] .nav-link {
+  border: 1px solid rgb(62 125 93 / 38%) !important;
+  border-radius: 999px !important;
+  background: rgb(255 255 255 / 88%) !important;
+  color: #285c48 !important;
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+  clip-path: none;
+}
+
+:root[data-theme="christmas"] .nav-link[aria-current="page"] {
+  border-color: #9e1f26 !important;
+  background: linear-gradient(135deg, #b51b28, #8e171d) !important;
+  color: #fffdf7 !important;
+  box-shadow: 0 4px 12px rgb(158 31 38 / 22%);
+}
+
+:root[data-theme="christmas"] .nav-link:hover,
+:root[data-theme="christmas"] .nav-link:focus-visible {
+  border-color: #3f8063 !important;
+  background: #edf5ea !important;
+  color: #18372f !important;
+  box-shadow: 0 5px 14px rgb(47 91 74 / 18%);
+  transform: translateY(-2px);
+}
+
+:root[data-theme="christmas"] .notepad,
+:root[data-theme="christmas"] .notepad.progress-frame {
+  border: 1px solid rgb(62 125 93 / 42%);
+  border-radius: 18px !important;
+  background:
+    linear-gradient(145deg, rgb(255 253 247 / 96%), rgb(242 248 240 / 94%));
+  background-image:
+    linear-gradient(145deg, rgb(255 253 247 / 96%), rgb(242 248 240 / 94%));
+  box-shadow:
+    0 14px 34px rgb(38 83 65 / 18%),
+    inset 0 0 0 4px rgb(255 255 255 / 48%);
+  clip-path: none;
+  backdrop-filter: blur(5px);
+}
+
+:root[data-theme="christmas"] .notepad::before {
+  height: 5px;
+  background:
+    repeating-linear-gradient(90deg,
+      #b51b28 0 14px,
+      #f7f5ed 14px 22px,
+      #2f7a54 22px 36px,
+      #f7f5ed 36px 44px);
+  box-shadow: 0 2px 8px rgb(47 91 74 / 16%);
+}
+
+:root[data-theme="christmas"] .text-black,
+:root[data-theme="christmas"] .text-gray-700,
+:root[data-theme="christmas"] .profile-bio,
+:root[data-theme="christmas"] .profile-list,
+:root[data-theme="christmas"] .hobby-list,
+:root[data-theme="christmas"] .focus-score,
+:root[data-theme="christmas"] .meter-label {
+  color: #18372f;
+}
+
+:root[data-theme="christmas"] .text-gray-600,
+:root[data-theme="christmas"] header > p,
+:root[data-theme="christmas"] header .text-xl,
+:root[data-theme="christmas"] .focus-game,
+:root[data-theme="christmas"] .meter-caption,
+:root[data-theme="christmas"] .section-heading p,
+:root[data-theme="christmas"] .hero-score,
+:root[data-theme="christmas"] footer,
+:root[data-theme="christmas"] .profile-pronouns {
+  color: #587268;
+}
+
+:root[data-theme="christmas"] .text-emerald-800,
+:root[data-theme="christmas"] .text-emerald-700,
+:root[data-theme="christmas"] .notepad h2.text-4xl,
+:root[data-theme="christmas"] .notepad h2.text-3xl,
+:root[data-theme="christmas"] .notepad h3,
+:root[data-theme="christmas"] .panel-label,
+:root[data-theme="christmas"] header .intro-copy,
+:root[data-theme="christmas"] .focus-label,
+:root[data-theme="christmas"] .game-status,
+:root[data-theme="christmas"] .focus-score strong,
+:root[data-theme="christmas"] .hero-score strong,
+:root[data-theme="christmas"] .profile-list li::before {
+  color: #a31d27;
+  text-shadow: none;
+}
+
+:root[data-theme="christmas"] .notepad .grid > div,
+:root[data-theme="christmas"] .profile-columns > section,
+:root[data-theme="christmas"] .hero-card {
+  border-color: rgb(62 125 93 / 30%);
+  border-radius: 12px;
+  background: rgb(247 250 244 / 90%);
+}
+
+:root[data-theme="christmas"] .profile-pronouns {
+  border-top-color: rgb(62 125 93 / 32%);
+  border-bottom-color: rgb(62 125 93 / 32%);
+}
+
+:root[data-theme="christmas"] .profile-portrait,
+:root[data-theme="christmas"] .focus-portrait,
+:root[data-theme="christmas"] .hero-portrait {
+  filter: drop-shadow(0 5px 8px rgb(37 82 63 / 18%));
+}
+
+:root[data-theme="christmas"] .song-portrait {
+  border-color: #6b9d78;
+  box-shadow: 0 3px 10px rgb(47 91 74 / 18%);
+}
+
+:root[data-theme="christmas"] .progress-meter,
+:root[data-theme="christmas"] .progress-meter::-webkit-progress-bar {
+  border-radius: 999px;
+  background: #dce8dc;
+  box-shadow: inset 0 1px 4px rgb(47 91 74 / 16%);
+}
+
+:root[data-theme="christmas"] .progress-meter {
+  accent-color: #2f7a54;
+}
+
+:root[data-theme="christmas"] .progress-meter::-webkit-progress-value {
+  border-radius: 999px;
+  background: linear-gradient(90deg, #3f8063, #9ec8a4);
+  box-shadow: 0 0 8px rgb(63 128 99 / 22%);
+}
+
+:root[data-theme="christmas"] .progress-meter::-moz-progress-bar {
+  border-radius: 999px;
+  background: linear-gradient(90deg, #3f8063, #9ec8a4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme="christmas"] .nav-link,
+  :root[data-theme="christmas"] .nav-link:hover,
+  :root[data-theme="christmas"] .nav-link:focus-visible {
+    transform: none;
+    transition: none;
+  }
+}

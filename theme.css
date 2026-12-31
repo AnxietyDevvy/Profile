@@ -1135,3 +1135,212 @@ footer {
     transition: none;
   }
 }
+
+:root[data-theme="dnd"] {
+  color-scheme: dark;
+  --night: #100d09;
+  --plum: #21170f;
+  --plum-light: #3a2a1b;
+  --wine: #6f1d18;
+  --candle: #d4ad62;
+  --bone: #efe3c7;
+  --muted: #b9aa8b;
+  --line: rgb(193 151 86 / 58%);
+}
+
+:root[data-theme="dnd"] body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: var(--bone);
+  background-color: var(--night);
+  background-image:
+    linear-gradient(rgb(12 9 6 / 62%), rgb(12 9 6 / 78%)),
+    radial-gradient(circle at 50% 20%, rgb(206 169 102 / 12%), transparent 42%),
+    url("Images/dnd_background.jpg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  font-family: 'DM Sans', Georgia, serif;
+}
+
+:root[data-theme="dnd"] h1,
+:root[data-theme="dnd"] h2,
+:root[data-theme="dnd"] h3,
+:root[data-theme="dnd"] .focus-heading,
+:root[data-theme="dnd"] .section-heading h2,
+:root[data-theme="dnd"] .hero-card h3 {
+  color: var(--bone);
+  font-family: 'UnifrakturCook', Georgia, 'Times New Roman', serif;
+  letter-spacing: 0.01em;
+  text-shadow: 0 3px 14px rgb(0 0 0 / 65%);
+}
+
+:root[data-theme="dnd"] header h1.text-6xl,
+:root[data-theme="dnd"] .profile-card h1 {
+  color: #f1ddb0;
+  font-family: 'UnifrakturCook', Georgia, 'Times New Roman', serif;
+  text-shadow:
+    0 2px 0 #25150d,
+    0 5px 22px rgb(212 173 98 / 24%);
+}
+
+:root[data-theme="dnd"] nav[aria-label="Main navigation"] {
+  border: 2px solid rgb(193 151 86 / 72%);
+  border-radius: 6px;
+  background:
+    linear-gradient(145deg, rgb(43 31 20 / 94%), rgb(20 15 11 / 96%));
+  box-shadow:
+    0 12px 28px rgb(0 0 0 / 48%),
+    inset 0 0 0 3px rgb(239 227 199 / 5%);
+}
+
+:root[data-theme="dnd"] .nav-link {
+  border: 1px solid rgb(193 151 86 / 48%) !important;
+  border-radius: 3px !important;
+  background:
+    linear-gradient(145deg, rgb(74 55 34 / 96%), rgb(38 27 18 / 96%)) !important;
+  color: #eadab5 !important;
+  font-family: Georgia, 'Times New Roman', serif;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  clip-path: none;
+}
+
+:root[data-theme="dnd"] .nav-link[aria-current="page"] {
+  border-color: #d4ad62 !important;
+  background:
+    linear-gradient(145deg, #6f1d18, #431511) !important;
+  color: #fff1c8 !important;
+  box-shadow: 0 0 14px rgb(212 173 98 / 18%), inset 0 0 10px rgb(212 173 98 / 8%);
+}
+
+:root[data-theme="dnd"] .nav-link:hover,
+:root[data-theme="dnd"] .nav-link:focus-visible {
+  border-color: #d4ad62 !important;
+  background:
+    linear-gradient(145deg, #56402a, #35251a) !important;
+  color: #fff1c8 !important;
+  box-shadow: 0 6px 16px rgb(0 0 0 / 38%);
+  transform: translateY(-2px);
+}
+
+:root[data-theme="dnd"] .notepad,
+:root[data-theme="dnd"] .notepad.progress-frame {
+  border: 1px solid var(--line);
+  border-radius: 8px !important;
+  background:
+    linear-gradient(145deg, rgb(44 34 23 / 96%), rgb(20 16 12 / 97%));
+  background-image:
+    linear-gradient(145deg, rgb(44 34 23 / 96%), rgb(20 16 12 / 97%));
+  box-shadow:
+    0 18px 44px rgb(0 0 0 / 58%),
+    inset 0 0 0 4px rgb(212 173 98 / 6%);
+  clip-path: none;
+}
+
+:root[data-theme="dnd"] .notepad::before {
+  height: 5px;
+  background:
+    repeating-linear-gradient(90deg,
+      #d4ad62 0 10px,
+      #7f542c 10px 13px,
+      #d4ad62 13px 22px,
+      #2f2117 22px 25px);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 38%);
+}
+
+:root[data-theme="dnd"] .text-black,
+:root[data-theme="dnd"] .text-gray-700,
+:root[data-theme="dnd"] .profile-bio,
+:root[data-theme="dnd"] .profile-list,
+:root[data-theme="dnd"] .hobby-list,
+:root[data-theme="dnd"] .focus-score,
+:root[data-theme="dnd"] .meter-label {
+  color: var(--bone);
+}
+
+:root[data-theme="dnd"] .text-gray-600,
+:root[data-theme="dnd"] header > p,
+:root[data-theme="dnd"] header .text-xl,
+:root[data-theme="dnd"] .focus-game,
+:root[data-theme="dnd"] .meter-caption,
+:root[data-theme="dnd"] .section-heading p,
+:root[data-theme="dnd"] .hero-score,
+:root[data-theme="dnd"] footer,
+:root[data-theme="dnd"] .profile-pronouns {
+  color: var(--muted);
+}
+
+:root[data-theme="dnd"] .text-emerald-800,
+:root[data-theme="dnd"] .text-emerald-700,
+:root[data-theme="dnd"] .notepad h2.text-4xl,
+:root[data-theme="dnd"] .notepad h2.text-3xl,
+:root[data-theme="dnd"] .notepad h3,
+:root[data-theme="dnd"] .panel-label,
+:root[data-theme="dnd"] header .intro-copy,
+:root[data-theme="dnd"] .focus-label,
+:root[data-theme="dnd"] .game-status,
+:root[data-theme="dnd"] .focus-score strong,
+:root[data-theme="dnd"] .hero-score strong,
+:root[data-theme="dnd"] .profile-list li::before {
+  color: #d4ad62;
+  text-shadow: 0 0 10px rgb(212 173 98 / 18%);
+}
+
+:root[data-theme="dnd"] .notepad .grid > div,
+:root[data-theme="dnd"] .profile-columns > section,
+:root[data-theme="dnd"] .hero-card {
+  border-color: rgb(193 151 86 / 36%);
+  border-radius: 6px;
+  background: rgb(13 11 8 / 68%);
+}
+
+:root[data-theme="dnd"] .profile-pronouns {
+  border-top-color: var(--line);
+  border-bottom-color: var(--line);
+}
+
+:root[data-theme="dnd"] .profile-portrait,
+:root[data-theme="dnd"] .focus-portrait,
+:root[data-theme="dnd"] .hero-portrait {
+  filter:
+    sepia(18%)
+    drop-shadow(0 5px 10px rgb(0 0 0 / 45%));
+}
+
+:root[data-theme="dnd"] .song-portrait {
+  border-color: #c19756;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 42%);
+}
+
+:root[data-theme="dnd"] .progress-meter,
+:root[data-theme="dnd"] .progress-meter::-webkit-progress-bar {
+  border-radius: 3px;
+  background: #302418;
+  box-shadow: inset 0 1px 5px rgb(0 0 0 / 65%);
+}
+
+:root[data-theme="dnd"] .progress-meter {
+  accent-color: #d4ad62;
+}
+
+:root[data-theme="dnd"] .progress-meter::-webkit-progress-value {
+  border-radius: 3px;
+  background: linear-gradient(90deg, #6f1d18, #c19756);
+  box-shadow: 0 0 8px rgb(212 173 98 / 22%);
+}
+
+:root[data-theme="dnd"] .progress-meter::-moz-progress-bar {
+  border-radius: 3px;
+  background: linear-gradient(90deg, #6f1d18, #c19756);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme="dnd"] .nav-link,
+  :root[data-theme="dnd"] .nav-link:hover,
+  :root[data-theme="dnd"] .nav-link:focus-visible {
+    transform: none;
+    transition: none;
+  }
+}
